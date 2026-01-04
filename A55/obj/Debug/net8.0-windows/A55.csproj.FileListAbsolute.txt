@@ -1,0 +1,17 @@
+D:\333\source\repos\A55\A55\bin\Debug\net8.0-windows\A55.exe
+D:\333\source\repos\A55\A55\bin\Debug\net8.0-windows\A55.deps.json
+D:\333\source\repos\A55\A55\bin\Debug\net8.0-windows\A55.runtimeconfig.json
+D:\333\source\repos\A55\A55\bin\Debug\net8.0-windows\A55.dll
+D:\333\source\repos\A55\A55\bin\Debug\net8.0-windows\A55.pdb
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.Form1.resources
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.csproj.GenerateResource.cache
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.GeneratedMSBuildEditorConfig.editorconfig
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.AssemblyInfoInputs.cache
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.AssemblyInfo.cs
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.csproj.CoreCompileInputs.cache
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.dll
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\refint\A55.dll
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.pdb
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.genruntimeconfig.cache
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\ref\A55.dll
+D:\333\source\repos\A55\A55\obj\Debug\net8.0-windows\A55.Properties.Resources.resources
